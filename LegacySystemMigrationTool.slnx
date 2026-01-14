@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="LegacySystemMigrationTool.API/LegacySystemMigrationTool.API.csproj" />
+  <Project Path="LegacySystemMigrationTool.Core/LegacySystemMigrationTool.Core.csproj" />
+  <Project Path="LegacySystemMigrationTool.Tests/LegacySystemMigrationTool.Tests.csproj" />
+</Solution>
